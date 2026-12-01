@@ -2,6 +2,18 @@
 
 <!-- CHANGELOG_INSERT -->
 
+## Version 1.4.8 (2026-12-01)
+
+* Update Gradle to v9.9.3 ([#202](https://github.com/LikeTheSalad/asmifier/pull/202))
+* Update plugin spotless to v8.12.0 ([#201](https://github.com/LikeTheSalad/asmifier/pull/201))
+* Update Gradle to v9.9.2 ([#200](https://github.com/LikeTheSalad/asmifier/pull/200))
+* Update dependency com.google.errorprone:error_prone_core to v2.53.0 ([#199](https://github.com/LikeTheSalad/asmifier/pull/199))
+* Update Spotless and apply required Java formatting ([#198](https://github.com/LikeTheSalad/asmifier/pull/198))
+* Update dependency com.uber.nullaway:nullaway to v0.14.4 ([#197](https://github.com/LikeTheSalad/asmifier/pull/197))
+* Update Gradle to v9.9.1 ([#196](https://github.com/LikeTheSalad/asmifier/pull/196))
+* Update Gradle to v9.9.0 ([#195](https://github.com/LikeTheSalad/asmifier/pull/195))
+* Update dependency com.google.errorprone:error_prone_core to v2.52.0 ([#193](https://github.com/LikeTheSalad/asmifier/pull/193))
+
 ## Version 1.4.7 (2026-11-01)
 
 * Update plugin errorprone to v5.2.0 ([#190](https://github.com/LikeTheSalad/asmifier/pull/190))
