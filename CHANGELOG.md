@@ -2,6 +2,10 @@
 
 <!-- CHANGELOG_INSERT -->
 
+## Version 1.4.9 (2027-01-01)
+
+* Update Gradle to v9.9.4 ([#205](https://github.com/LikeTheSalad/asmifier/pull/205))
+
 ## Version 1.4.8 (2026-12-01)
 
 * Update Gradle to v9.9.3 ([#202](https://github.com/LikeTheSalad/asmifier/pull/202))
